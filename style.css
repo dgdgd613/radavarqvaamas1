@@ -1,0 +1,81 @@
+body {
+  background-color: hsl(235, 18%, 26%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.maindiv {
+  background-color: white;
+  width: 650px;
+  height: 470px;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+}
+
+.image1 {
+  width: 310px;
+  height: 600px;
+}
+
+h1 {
+  padding-top: 40px;
+}
+
+.rame1 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  margin-top: -20px;
+}
+
+h5 {
+  color: hsl(234, 29%, 20%);
+}
+
+.email {
+  border: 1px solid black;
+  width: 250px;
+  height: 35px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.divdiv {
+  background-color: hsl(234, 29%, 20%);
+  width: 270px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+button {
+  background-color: hsl(234, 29%, 20%);
+  border-radius: 10px;
+  width: 260px;
+  margin-top: 20px;
+  margin-left: 0px;
+  cursor: pointer;
+}
+
+.vso p {
+  color: white;
+}
+
+.text1 {
+  padding-top: 5px;
+}
+
+.mainrame {
+  padding-top: 5px;
+}
+
+h1 {
+  color: hsl(234, 29%, 20%);
+}
+
+.button:hover {
+  background: linear-gradient(to right, red, pink);
+}
